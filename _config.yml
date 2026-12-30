@@ -1,0 +1,12 @@
+title: Léa MARCHAL
+description: Associate Professor in Economics, Paris 1 Pantheon-Sorbonne University
+lang: en
+
+# Each line break in a page's text is kept as a line break on the site.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+
+exclude:
+  - README.md

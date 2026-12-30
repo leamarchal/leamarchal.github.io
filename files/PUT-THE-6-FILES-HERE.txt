@@ -1,0 +1,10 @@
+Save these 6 files in this folder, with exactly these names:
+
+Photo_Lea.png
+Marchal_CV_en.pdf
+420_Marchal_Ourens_Sabbadini.pdf
+25010.pdf
+RES_brief.pdf
+Slides_Marchal_ETSG2025.pdf
+
+You can then delete this text file.
