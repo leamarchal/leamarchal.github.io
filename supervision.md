@@ -6,7 +6,7 @@ permalink: /supervision/
 
 ### PHD STUDENTS
 
-**[C. Aranzana](https://www.ub.edu/school-economics/phd_students/aranzana-moreno-cristina/)**, Universitat de Barcelona
+**[C. Aranzana](https://cristinaaranzana.github.io/)**, Universitat de Barcelona
 External supervisor for the UB with J. Vázquez-Grenno and A. Terskaya.
 *Care Work, Gender Inequality, and Female Immigration*
 
