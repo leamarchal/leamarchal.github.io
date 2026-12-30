@@ -22,5 +22,14 @@
 {{ content }}
   </main>
   <footer>© Léa Marchal</footer>
+  <script>
+    // Open links to other websites in a new tab.
+    document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+      if (link.hostname !== location.hostname) {
+        link.target = '_blank';
+        link.rel = 'noopener';
+      }
+    });
+  </script>
 </body>
 </html>
