@@ -7,7 +7,7 @@ permalink: /workingpapers/
 Léa MARCHAL, Claire NAIDITCH, Giulia SABBADINI, Martin VALDEZ
 **Foreign Workers and the Choice of Export Mode**
 This paper studies the impact of skilled foreign workers on firms’ export modes. We build a model featuring heterogeneous firms, incorporating trade intermediaries and foreign workers, and analyse how these workers influence firms’ decisions to export directly, indirectly, or not at all. We find that foreign workers help firms overcome productivity constraints for both direct and indirect exports. This pro-trade effect is larger for low-productivity firms engaged in indirect exporting. Using detailed customs and employer-employee data from Portugal and an instrumentation strategy, we find evidence supporting the pro-trade effect of skilled foreign workers, along with their asymmetric impact across firms of different sizes. Our results indicate that the positive effect of foreign workers on exports has been underestimated until now, as indirect exporting has never been explored in this context.
-<span class="note">Paper available soon.</span> [ETSG 2025 slides]({{ '/files/Slides_Marchal_ETSG2025.pdf' | relative_url }})
+<span class="note">Paper available soon.</span> 
 
 Farida ABDELSALAM, Léa MARCHAL, Frauke STEGLICH
 **How Due Diligence Shapes Firms’ Imports**
