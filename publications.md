@@ -17,7 +17,7 @@ The World Economy.
 Amandine AUBRY, Jérôme HÉRICOURT, Léa MARCHAL, Clément NEDONCELLE (2026) <mark>New!</mark>
 **Does Immigration Affect Native Wages? A Meta-Analysis**
 Labour Economics.
-[Open access paper](https://doi.org/10.1016/j.labeco.2025.102815) ~ [CES Working Paper (2025)]({{ '/files/25010.pdf' | relative_url }}) ~ [CEPII Working Paper (2025)](https://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=14651)
+[Open access paper](https://doi.org/10.1016/j.labeco.2025.102815) ~ [CES Working Paper (2025)]({{ '/files/25010.pdf' | relative_url }}) 
 
 Jerg GUTMANN, Léa MARCHAL, Betül SIMSEK (2025)
 **Women’s Rights and the Gender Migration Gap**.
