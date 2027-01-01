@@ -23,9 +23,11 @@
   </main>
   <footer>© Léa Marchal</footer>
   <script>
-    // Open links to other websites in a new tab.
-    document.querySelectorAll('a[href^="http"]').forEach(function (link) {
-      if (link.hostname !== location.hostname) {
+    // Open PDFs and links to other websites in a new tab.
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      var external = /^https?:$/.test(link.protocol) && link.hostname !== location.hostname;
+      var pdf = /\.pdf$/i.test(link.pathname);
+      if (external || pdf) {
         link.target = '_blank';
         link.rel = 'noopener';
       }
